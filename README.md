@@ -1,11 +1,16 @@
-# Homebrew tap for Matty
+# Karya Labs Homebrew tap
 
-[Matty](https://karyalabs.dev/matty/) is a native desktop client for
-Mattermost. This tap holds its Homebrew cask.
+Homebrew casks for [Karya Labs](https://github.com/karyalabs) apps. Today
+that is [Matty](https://karyalabs.dev/matty/), a native desktop client for
+Mattermost.
 
 ```sh
-brew install --cask karyalabs/matty/matty
+brew install --cask karyalabs/tap/matty
 ```
+
+This repository used to be `karyalabs/homebrew-matty`. The old
+`karyalabs/matty/matty` name still works, and a tap added under it keeps
+updating.
 
 The cask installs the signed, notarized DMG from the newest stable release
 on [GitHub Releases](https://github.com/karyalabs/matty/releases). Betas
