@@ -1,9 +1,9 @@
 # Template for the Matty cask in the karyalabs/homebrew-matty tap (#203).
-# scripts/homebrew-cask fills in 1.0.0 and f46fac164fa7b7c13675fcdcf29ce3065b469f0ba7b6f4a1511c024ed49a6fe1 from a release's
+# scripts/homebrew-cask fills in 1.0.1 and 8f80e6ad6c04389a28334643cfe8f1ff28a0f54e3b93ce13d74217c8ed4a5cee from a release's
 # SHA256SUMS; the release workflow opens the bump pull request on the tap.
 cask "matty" do
-  version "1.0.0"
-  sha256 "f46fac164fa7b7c13675fcdcf29ce3065b469f0ba7b6f4a1511c024ed49a6fe1"
+  version "1.0.1"
+  sha256 "8f80e6ad6c04389a28334643cfe8f1ff28a0f54e3b93ce13d74217c8ed4a5cee"
 
   url "https://github.com/karyalabs/matty/releases/download/v#{version}/Matty-#{version}.dmg"
   name "Matty"
